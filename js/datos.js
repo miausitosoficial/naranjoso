@@ -16,7 +16,7 @@ const PERSONAJES = [
     subtitulo: "El protagonista",
     desc: "Flojo, glotón y de buen corazón. Duerme en la cama del dueño y come la comida de los demás.",
     nota: "Bebé en los caps. 1–3 · crecido desde el cap. 4",
-    caps: ["1", "2", "3", "4", "5", "5.1", "5.2", "6", "7", "8", "9", "10"],
+    caps: ["1", "2", "3", "4", "5", "5.1", "5.2", "6", "7", "8", "9", "10", "11"],
     fisica: [
       "Gato atigrado naranja con blanco: pecho, patitas, hocico y una franja en la frente blancos.",
       "Ojos verdes enormes y brillantes, bigotes largos y pelaje esponjoso con mechones.",
@@ -97,6 +97,22 @@ const PERSONAJES = [
       "Buena amiga: se unió al equipo en el 5 contra 3 sin pensarlo dos veces.",
     ],
     frase: "¡Nosotros también!" },
+
+  { id: "gatito", nombre: "Gatito bebé", grupo: "equipo", rol: "Recién llegado", tinte: "#FCE9CF",
+    subtitulo: "Nombre por elegir",
+    desc: "El nuevo de la casa: chiquitito, crema con rayas naranjas. ¡Su nombre lo eligen ustedes!",
+    nota: "Su nombre se decide por votación en los comentarios del cap. 11",
+    caps: ["11"],
+    fisica: [
+      "Gatito bebé color crema con rayas naranjas en la cabeza, el lomo y la cola.",
+      "Ojos azules enormes y cabeza grande, como Naranjoso cuando era bebé.",
+      "Pechito y patitas blancas, y pelaje esponjoso.",
+    ],
+    personalidad: [
+      "Es el nuevo integrante de la casa: llegó en el cap. 11.",
+      "Sin querer puso celoso a Naranjoso, que le robó su camita.",
+      "Su nombre todavía es un misterio: ¡lo eligen los fans en los comentarios del cap. 11 en TikTok!",
+    ] },
 
   { id: "garras", nombre: "Garras", grupo: "villano", rol: "Villano", tinte: "#E9D6C6",
     subtitulo: "El villano (el gato grande)",
@@ -222,6 +238,9 @@ const CAPITULOS = [
   { n: "10", titulo: "¡Feliz cumple Naranjoso!", img: "portada_cap10", video: "assets/videos/cap10.mp4",
     desc: "Capítulo especial: Naranjoso cree que todos olvidaron su cumpleaños… pero sus amigos (¡y hasta Garras!) le preparan una fiesta sorpresa.",
     url: "https://www.tiktok.com/@miausitos_oficial/video/7712961033949695238" },
+  { n: "11", titulo: "El gatito nuevo", img: "portada_cap11", video: "assets/videos/cap11.mp4",
+    desc: "Llega un gatito nuevo a la casa y Naranjoso se pone celoso: le roba la camita… pero esa noche, en plena tormenta, el bebé desaparece. ¿Cómo se llamará? ¡Vota en los comentarios!",
+    url: "https://www.tiktok.com/@miausitos_oficial/video/7713772392845167890" },
 ];
 
 /* Partes: los capítulos con el mismo número (5 · 5.1 · 5.2, o 6 y su Sh. Ep.) se muestran juntos
@@ -249,6 +268,7 @@ const DECO = {
   crema: ["palomitas", "leche", "corazon", "palomitas", "leche", "brillo"],
   atigrado: ["hoja-verde", "gota", "hoja-verde", "gota", "hoja-verde", "gota"],
   pelusa: ["ovillo", "zzz", "flor", "ovillo", "zzz", "flor"],
+  gatito: ["biberon", "corazon", "lluvia", "biberon", "brillo", "lluvia"],
 };
 
 /* Todas las poses (mismos nombres para cada personaje) */

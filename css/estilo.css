@@ -316,7 +316,7 @@ button { font: inherit; color: inherit; }
   .catalogo { gap: 22px; }
   .selector-zona { order: 2; }
   .filtros-cat { margin: 0; }
-  .selector { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 14px 12px; overflow: visible; margin: 0; padding: 6px 4px 4px; }
+  .selector { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 14px 12px; overflow: visible; margin: 0; padding: 6px 4px 4px; }
   .tile { width: auto; }
   .foco { grid-template-columns: 1.05fr 1fr; min-height: 470px; }
   .foco-escena { min-height: 100%; }

@@ -229,4 +229,21 @@ document.body.insertAdjacentHTML("afterbegin", `<svg width="0" height="0" style=
   <g fill="#F7A8C4"><circle cx="32" cy="18" r="10"/><circle cx="45.3" cy="27.7" r="10"/><circle cx="40.2" cy="43.3" r="10"/><circle cx="23.8" cy="43.3" r="10"/><circle cx="18.7" cy="27.7" r="10"/></g>
   <circle cx="32" cy="32" r="8" fill="#FFD45C"/><circle cx="29.5" cy="29.5" r="2.4" fill="#FFF1B8"/>
 </symbol>
+<symbol id="d-biberon" viewBox="0 0 64 64">
+  <g transform="rotate(-20 32 32)">
+    <path d="M28 6 Q32 2 36 6 L37 13 H27 Z" fill="#F7A8C4"/>
+    <rect x="23" y="12" width="18" height="7" rx="3" fill="#8FCBF2"/>
+    <rect x="21" y="18" width="22" height="40" rx="9" fill="#F4F9FF"/>
+    <path d="M21 36 H43 V49 Q43 58 34 58 H30 Q21 58 21 49 Z" fill="#FFF3D6"/>
+    <path d="M36 25 H40 M36 31 H40 M36 37 H40" stroke="#8FCBF2" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="24" y="22" width="4" height="26" rx="2" fill="#fff"/>
+  </g>
+</symbol>
+
+<symbol id="d-lluvia" viewBox="0 0 64 64">
+  <g fill="#9FA9C4"><circle cx="20" cy="27" r="11"/><circle cx="33" cy="19" r="13"/><circle cx="45" cy="28" r="10"/><rect x="10" y="25" width="45" height="13" rx="6.5"/></g>
+  <path d="M10 32 Q32 41 55 32 V32 Q55 38 48.5 38 H16.5 Q10 38 10 32Z" fill="#8792B0"/>
+  <ellipse cx="29" cy="14" rx="6" ry="3.2" fill="#B9C2D8" transform="rotate(-20 29 14)"/>
+  <g fill="#7DB8EC"><path d="M19 44 Q21 49 19 52 Q17 49 19 44Z"/><path d="M32 46 Q34 51 32 54 Q30 51 32 46Z"/><path d="M45 44 Q47 49 45 52 Q43 49 45 44Z"/><path d="M26 54 Q28 59 26 62 Q24 59 26 54Z"/><path d="M39 54 Q41 59 39 62 Q37 59 39 54Z"/></g>
+</symbol>
 </svg>`);
