@@ -16,7 +16,7 @@ const PERSONAJES = [
     subtitulo: "El protagonista",
     desc: "Flojo, glotón y de buen corazón. Duerme en la cama del dueño y come la comida de los demás.",
     nota: "Bebé en los caps. 1–3 · crecido desde el cap. 4",
-    caps: ["1", "2", "3", "4", "5", "5.1", "5.2", "6", "7", "8", "9", "10", "11"],
+    caps: ["1", "2", "3", "4", "5", "5.1", "5.2", "6", "7", "8", "9", "10", "11", "11.1"],
     fisica: [
       "Gato atigrado naranja con blanco: pecho, patitas, hocico y una franja en la frente blancos.",
       "Ojos verdes enormes y brillantes, bigotes largos y pelaje esponjoso con mechones.",
@@ -36,7 +36,7 @@ const PERSONAJES = [
   { id: "nube", nombre: "Nube", grupo: "equipo", rol: "Amiga", tinte: "#DDEBFA",
     subtitulo: "La mejor amiga",
     desc: "Blanca, esponjosa y muy dramática. Demandó a Gris por robarle el aura… y ganó.",
-    caps: ["4", "5", "5.1", "5.2", "6", "7", "9", "10"],
+    caps: ["4", "5", "5.1", "5.2", "6", "7", "9", "10", "11.1"],
     fisica: [
       "Gata completamente blanca, la más esponjosa del barrio.",
       "Ojos azul cielo, naricita rosada y almohadillas rosadas.",
@@ -53,7 +53,7 @@ const PERSONAJES = [
   { id: "gris", nombre: "Gris", grupo: "equipo", rol: "Amigo", tinte: "#E2E5EC",
     subtitulo: "El amigo con estilo",
     desc: "Esmoquin gris, relajado y fotogénico. Fan de las palomitas.",
-    caps: ["4", "5", "5.1", "5.2", "6", "9", "10"],
+    caps: ["4", "5", "5.1", "5.2", "6", "9", "10", "11.1"],
     fisica: [
       "Gato gris azulado tipo esmoquin, con pecho y patitas blancas.",
       "Ojos azules y mirada medio dormida cuando posa.",
@@ -70,7 +70,7 @@ const PERSONAJES = [
   { id: "luna", nombre: "Luna", grupo: "equipo", rol: "Amiga", tinte: "#E6E0F0",
     subtitulo: "La misteriosa",
     desc: "Negra, de ojos dorados y muy callada. La noctámbula del grupo.",
-    caps: ["4", "5", "5.1", "5.2", "6", "9", "10"],
+    caps: ["4", "5", "5.1", "5.2", "6", "9", "10", "11.1"],
     fisica: [
       "Gata negra de pelaje brillante con reflejos grisáceos.",
       "Ojos amarillos dorados que brillan en la oscuridad.",
@@ -86,7 +86,7 @@ const PERSONAJES = [
   { id: "manchas", nombre: "Manchas", grupo: "equipo", rol: "Amiga", tinte: "#FBE3C8",
     subtitulo: "La alegre",
     desc: "Calicó fiestera y comelona. La primera en celebrar.",
-    caps: ["4", "5", "5.1", "5.2", "6", "9", "10"],
+    caps: ["4", "5", "5.1", "5.2", "6", "9", "10", "11.1"],
     fisica: [
       "Gata calicó: blanca con manchas naranjas y negras.",
       "Ojos color miel y carita redonda.",
@@ -98,11 +98,10 @@ const PERSONAJES = [
     ],
     frase: "¡Nosotros también!" },
 
-  { id: "gatito", nombre: "Gatito bebé", grupo: "equipo", rol: "Recién llegado", tinte: "#FCE9CF",
-    subtitulo: "Nombre por elegir",
-    desc: "El nuevo de la casa: chiquitito, crema con rayas naranjas. ¡Su nombre lo eligen ustedes!",
-    nota: "Su nombre se decide por votación en los comentarios del cap. 11",
-    caps: ["11"],
+  { id: "gatito", nombre: "Manolin", grupo: "equipo", rol: "El bebé de la casa", tinte: "#FCE9CF",
+    desc: "El nuevo de la casa: chiquitito, crema con rayas naranjas. ¡Los fans lo bautizaron Manolin!",
+    nota: "Su nombre lo eligieron los fans en los comentarios del cap. 11",
+    caps: ["11", "11.1"],
     fisica: [
       "Gatito bebé color crema con rayas naranjas en la cabeza, el lomo y la cola.",
       "Ojos azules enormes y cabeza grande, como Naranjoso cuando era bebé.",
@@ -111,7 +110,7 @@ const PERSONAJES = [
     personalidad: [
       "Es el nuevo integrante de la casa: llegó en el cap. 11.",
       "Sin querer puso celoso a Naranjoso, que le robó su camita.",
-      "Su nombre todavía es un misterio: ¡lo eligen los fans en los comentarios del cap. 11 en TikTok!",
+      "Su nombre lo eligieron los fans en los comentarios: ¡se llama Manolin!",
     ] },
 
   { id: "garras", nombre: "Garras", grupo: "villano", rol: "Villano", tinte: "#E9D6C6",
@@ -160,6 +159,23 @@ const PERSONAJES = [
     ],
     frase: "Grrrr… (un gruñido)",
     caras: ["sentado_normal", "sentado_enojado", "sentado_erizado", "sentado_cabeza_ladeada", "agazapado", "erizado_de_lado"] },
+
+  { id: "ladron", nombre: "El ladrón enmascarado", grupo: "villano", grupoNombre: "Misterioso", rol: "Identidad secreta", tinte: "#E3DCD2",
+    subtitulo: "¿Quién será?",
+    desc: "Un gato con antifaz que apareció en la cerca… y desapareció sin dejar rastro.",
+    nota: "Su identidad es un secreto",
+    caps: ["11.1"],
+    fisica: [
+      "Lleva antifaz negro, gorro negro con pompón rojo y bufanda roja a rayas blancas.",
+      "Carga un saco con el signo $.",
+      "Lo demás… es secreto.",
+    ],
+    personalidad: [
+      "Misterioso: aparece en la cerca, guiña un ojo y desaparece de un salto.",
+      "Deja huellitas por todas partes.",
+      "Nadie sabe quién es. ¿Tú qué crees? ¡Comenta en TikTok!",
+    ],
+    caras: ["sentado_normal", "sentado_mira_izquierda", "sentado_mira_derecha", "sentado_feliz", "sentado_sorprendido", "sentado_ojos_brillantes"] },
 
   { id: "humo", nombre: "Humo", grupo: "barrio", rol: "Vecino del barrio", tinte: "#E6E7EE",
     subtitulo: "Vecino del barrio",
@@ -241,6 +257,9 @@ const CAPITULOS = [
   { n: "11", titulo: "El gatito nuevo", img: "portada_cap11", video: "assets/videos/cap11.mp4",
     desc: "Llega un gatito nuevo a la casa y Naranjoso se pone celoso: le roba la camita… pero esa noche, en plena tormenta, el bebé desaparece. ¿Cómo se llamará? ¡Vota en los comentarios!",
     url: "https://www.tiktok.com/@miausitos_oficial/video/7713772392845167890" },
+  { n: "11.1", titulo: "Se llama Manolin", img: "portada_cap11.1", video: "assets/videos/cap11.1.mp4",
+    desc: "¡El gatito ya tiene nombre! Ustedes lo eligieron: se llama Manolin. Pero esa tarde… un gato con antifaz aparece en la cerca. ¿Quién es?",
+    url: "https://www.tiktok.com/@miausitos_oficial/video/7714105004646337793" },
 ];
 
 /* Partes: los capítulos con el mismo número (5 · 5.1 · 5.2, o 6 y su Sh. Ep.) se muestran juntos
@@ -269,6 +288,7 @@ const DECO = {
   atigrado: ["hoja-verde", "gota", "hoja-verde", "gota", "hoja-verde", "gota"],
   pelusa: ["ovillo", "zzz", "flor", "ovillo", "zzz", "flor"],
   gatito: ["biberon", "corazon", "lluvia", "biberon", "brillo", "lluvia"],
+  ladron: ["saco", "huellas", "antifaz", "saco", "huellas", "antifaz"],
 };
 
 /* Todas las poses (mismos nombres para cada personaje) */

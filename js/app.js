@@ -116,7 +116,7 @@ cargarTikTok().then(() => {
         <span class="decos" aria-hidden="true">${(DECO[p.id] || []).map((d, i) => `<svg class="deco d${i}" viewBox="0 0 64 64"><use href="#d-${d}"/></svg>`).join("")}</span>
       </div>
       <div class="foco-info">
-        <span class="foco-rol">${esc(GRUPOS[p.grupo])}</span>
+        <span class="foco-rol">${esc(p.grupoNombre || GRUPOS[p.grupo])}</span>
         <h3>${esc(p.nombre)}</h3>
         <p class="foco-sub">${esc(p.subtitulo || p.rol)}</p>
         ${p.frase ? `<p class="foco-frase">${esc(p.frase)}</p>` : ""}

@@ -246,4 +246,27 @@ document.body.insertAdjacentHTML("afterbegin", `<svg width="0" height="0" style=
   <ellipse cx="29" cy="14" rx="6" ry="3.2" fill="#B9C2D8" transform="rotate(-20 29 14)"/>
   <g fill="#7DB8EC"><path d="M19 44 Q21 49 19 52 Q17 49 19 44Z"/><path d="M32 46 Q34 51 32 54 Q30 51 32 46Z"/><path d="M45 44 Q47 49 45 52 Q43 49 45 44Z"/><path d="M26 54 Q28 59 26 62 Q24 59 26 54Z"/><path d="M39 54 Q41 59 39 62 Q37 59 39 54Z"/></g>
 </symbol>
+<symbol id="d-saco" viewBox="0 0 64 64">
+  <path d="M24 16 L40 16 L45 8 Q32 3 19 8 Z" fill="#BA9664"/>
+  <path d="M32 16 C14 16 8 30 9 42 C10 54 20 60 32 60 C44 60 54 54 55 42 C56 30 50 16 32 16Z" fill="#BA9664"/>
+  <path d="M10 44 C14 56 24 60 32 60 C42 60 52 55 55 44 C48 52 18 52 10 44Z" fill="#A27E50"/>
+  <path d="M22 17 H42" stroke="#78562F" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="20" cy="30" rx="4" ry="7" fill="#D2B283" transform="rotate(20 20 30)"/>
+  <text x="33" y="49" text-anchor="middle" font-family="Fredoka, sans-serif" font-weight="700" font-size="24" fill="#5A3C1E">$</text>
+</symbol>
+
+<symbol id="d-huellas" viewBox="0 0 64 64">
+  <g fill="#6F7F5A">
+    <g transform="translate(18 42) rotate(-20)"><ellipse cx="0" cy="3" rx="8" ry="7"/><ellipse cx="-8" cy="-6" rx="3.2" ry="3.8"/><ellipse cx="-3" cy="-10" rx="3.2" ry="3.8"/><ellipse cx="3" cy="-10" rx="3.2" ry="3.8"/><ellipse cx="8" cy="-6" rx="3.2" ry="3.8"/></g>
+    <g transform="translate(44 20) rotate(15)"><ellipse cx="0" cy="3" rx="8" ry="7"/><ellipse cx="-8" cy="-6" rx="3.2" ry="3.8"/><ellipse cx="-3" cy="-10" rx="3.2" ry="3.8"/><ellipse cx="3" cy="-10" rx="3.2" ry="3.8"/><ellipse cx="8" cy="-6" rx="3.2" ry="3.8"/></g>
+  </g>
+</symbol>
+
+<symbol id="d-antifaz" viewBox="0 0 64 64">
+  <path d="M4 26 Q2 20 8 21 L12 23 M60 26 Q62 20 56 21 L52 23" stroke="#1E1C26" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M8 24 Q32 16 56 24 Q60 36 50 42 Q40 46 32 38 Q24 46 14 42 Q4 36 8 24Z" fill="#1E1C26"/>
+  <ellipse cx="20" cy="31" rx="6.5" ry="5" fill="#FDF4E3"/><ellipse cx="44" cy="31" rx="6.5" ry="5" fill="#FDF4E3"/>
+  <circle cx="21" cy="31" r="2.6" fill="#3B2216"/><circle cx="45" cy="31" r="2.6" fill="#3B2216"/>
+  <path d="M14 25 Q22 21 28 24" stroke="#3E3B4C" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</symbol>
 </svg>`);

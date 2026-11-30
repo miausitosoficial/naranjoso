@@ -37,6 +37,7 @@ cargarTikTok().then(() => {
   });
   $("#fichaRol").textContent = p.rol;
   $("#fichaNombre").textContent = p.nombre;
+  if (p.nombre.length > 12) $("#fichaNombre").classList.add("largo"); // nombres largos: letra más chica
   $("#fichaSub").textContent = p.subtitulo || "";
   if (p.frase) { const f = $("#fichaFrase"); f.hidden = false; f.textContent = p.frase; }
   if (p.nota) { $("#fichaNota").hidden = false; $("#fichaNota").textContent = p.nota; }
@@ -46,7 +47,7 @@ cargarTikTok().then(() => {
       ? `<a href="${primera.url}" target="_blank" rel="noopener"><small>Primera aparición</small><b>Cap. ${esc(primera.n)} · ${esc(primera.titulo)}</b></a>`
       : `<small>Primera aparición</small><b>¡Próximamente!</b>`}</li>
     <li><small>Episodios</small><b>${p.caps.length} de ${capsLargos().length}</b></li>
-    <li><small>Grupo</small><b>${{ equipo: "Equipo Naranjoso", villano: "Pandilla de Garras", barrio: "Vecinos del barrio" }[p.grupo]}</b></li>`;
+    <li><small>Grupo</small><b>${p.grupoNombre || { equipo: "Equipo Naranjoso", villano: "Pandilla de Garras", barrio: "Vecinos del barrio" }[p.grupo]}</b></li>`;
 
   /* ---------- Física y personalidad ---------- */
   $("#fichaFisica").innerHTML = p.fisica.map(t => `<li>${esc(t)}</li>`).join("");
